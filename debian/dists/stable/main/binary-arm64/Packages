@@ -44,17 +44,17 @@ MD5sum: e13c2b9236fb3c98d72f3e50fdd99fef
 Description: A neofetch type info pane made for 320x170 displays
 
 Package: cardputer-dashboard
-Version: 0.1
+Version: 0.2
 Maintainer: cardputer-dashboard <rex@linux.com>
 Architecture: arm64
 Provides: cardputer-dashboard
 Priority: 0
 Section: utils
-Filename: pool/main/c/cardputer-dashboard/cardputer-dashboard_0.1_arm64.deb
-Size: 10592
-SHA256: abbbdfb6217f1149c90d054b962d1b71911f25ed9920f15df581656dcae9827a
-SHA1: b5f02196d699c10a632759024a06a62f4271d12e
-MD5sum: 0a401ba65e0d8504da90d556d0c6700b
+Filename: pool/main/c/cardputer-dashboard/cardputer-dashboard_0.2_arm64.deb
+Size: 12184
+SHA256: 3dc7c89bba8ce47f4cb61948b489280152b808a551cdca51ff69cc4eb7d0e896
+SHA1: 90c8ac4b5c7a36a3b31fb2db4cac7c02e83db692
+MD5sum: 927950f1e630086bfa1731db84b0399f
 Description: Dashboard for the CradPuter Zero when HDMI is plugged in.
 
 Package: cardputer-launcher-exit

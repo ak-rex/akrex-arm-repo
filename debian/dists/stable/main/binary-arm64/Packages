@@ -239,6 +239,31 @@ MD5sum: 4a80b239462ce20d5f21f63202444fbf
 Description: devterm-tic80-cpi for arm64
  devterm-tic80-cpi for arm64
 
+Package: firstboot-wizard
+Version: 0.1.2
+Architecture: arm64
+Maintainer: Rex <rex@linux.com>
+Installed-Size: 1856
+Depends: libc6 (>= 2.38), passwd, tzdata
+Recommends: network-manager, kbd
+Priority: 0
+Section: utils
+Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.1.2_arm64.deb
+Size: 504536
+SHA256: e88cbfced0e04fcc231e94cd60fab3a60d04539f522d7528b3739e47d8969a45
+SHA1: 1f8103e78a61231628567ffce071dc572220b6fe
+MD5sum: 24cab63c5f204c52dad8e46461cd3790
+Description: graphical first-boot setup wizard for small screens
+ Asks for a username, password, country, timezone, Wi-Fi network and login
+ mode on the framebuffer before any desktop exists, then creates the user and
+ applies the settings. LVGL based; scales from a 320x170 panel (M5Stack
+ Cardputer Zero) to 1280x720 (ClockworkPi uConsole), with screen rotation.
+ .
+ Runs once from firstboot-wizard.service on tty1, before login. System changes
+ are made by a shell helper; device-specific steps go in
+ /etc/firstboot-wizard.d/ hooks. Uses raspi-config for the Wi-Fi country and
+ timezone when it is installed.
+
 Package: fonts-noto-cjk
 Version: 1:20220127+repack1-1
 Architecture: all

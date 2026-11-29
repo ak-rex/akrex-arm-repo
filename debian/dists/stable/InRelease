@@ -4,42 +4,42 @@ Hash: SHA512
 Architectures: arm64 all
 Codename: debian
 Components: main
-Date: Sat, 28 Nov 2026 16:23:17 +0000
+Date: Sun, 29 Nov 2026 17:56:49 +0000
 Description: ak-rex's software/kernel repository
 Label: ak-rex Github
 Origin: ak-rex
 Suite: stable
 MD5Sum:
- 2be9540a66f77592bbfcf86596cea9b0              196 Release
- 345d89525024a4e96516bcc45f4ba110            40758 main/binary-arm64/Packages
- d05ebb40573136b2e5a26e0940d0f7b4            14972 main/binary-arm64/Packages.gz
+ 2225a9626f0b2e299aa49e5cca892dd5              196 Release
+ be0c4170fb7866990ecb3d08bf4d3493            41833 main/binary-arm64/Packages
+ 799cc3b5cd8e5b67b50979718fc1b75d            15461 main/binary-arm64/Packages.gz
  d9ab9793dc7c53a890c6eea312745acf              163 main/binary-arm64/Release
 SHA1:
- ce13eac81035954f199c0cf582b7d1d74cb1996d              196 Release
- 9d960d6c601fc3c0a5c41ef53483211f6448b975            40758 main/binary-arm64/Packages
- c654f5d62dd1717e465ff1c98c07876945db71d1            14972 main/binary-arm64/Packages.gz
+ eca4e732a5bc503fc52c72abd8cbef88c6c78ec8              196 Release
+ 7e5e4c42669af1123467a2a177cdffa10dd4b604            41833 main/binary-arm64/Packages
+ 040fbc9b96c11b9c674c27ad46aae0c5fa58df7f            15461 main/binary-arm64/Packages.gz
  82b72e6b91366f4bc3839daea7616a63d75249fb              163 main/binary-arm64/Release
 SHA256:
- 9ee15e168c16bd8aef3496c717be44b07f48319a8a6b5f3d4a14a8be44a19752              196 Release
- db7039d4bcb891da57316fa1e40883df2c5224acf799ed37a8bdfcd3f79a2b2e            40758 main/binary-arm64/Packages
- 98c01453b9e91f6254a2d8ceafbaf7a8cb3349ee4d7e0342b75e701a54babf5b            14972 main/binary-arm64/Packages.gz
+ 6495de1f99ca77f2881476fd88fdc292b421e3e7a5a0fa87c3ffc3d05bde22da              196 Release
+ ef39958413ce195a7dcf1c3995b1cb1906277c0f33b2e09ccea3a3e37400297a            41833 main/binary-arm64/Packages
+ 576f296e58d8aaa7e711bc8cfdb05580b6d31b36ad3ede3521dc353b108c5b5b            15461 main/binary-arm64/Packages.gz
  b2faf27614db74b7be9d633506d5c5b080d324d727df47493766e27af6d32042              163 main/binary-arm64/Release
 SHA512:
- f43e9e67ed95ec53e3540749da5064d59c1e4faa5baf37e570de357786d907ec67a6910f81f209987b71fd4198f2ae0066835ce5bcdde5b9e544bc7584924560              196 Release
- 352a07892b9d7208b7c7a17b8f3194150c7e097cf0a6f442c1d0d95df6ae46df619061b6b5ab090c5274004d7f581e0d390db7dc5bd8e87e0ff75cdd28d9bea0            40758 main/binary-arm64/Packages
- 9518e45d722a3bf9e8ca94afd4c6e39fc2956d755e684b282d67e28b2a4c366c8471e74b6716f9a272c5856583d5be3b207c2cfa2f5cfd2e26aaf95c2d378d34            14972 main/binary-arm64/Packages.gz
+ 2c52e8305f02e2c7eb3b67e9d436f0a3aa330acb3f824a3fa3c165c38929f03ca2234bfd4be7cf14fc1b8d80c3aca1e521ca68e698d4f7e1b48dba9d504610da              196 Release
+ 5eac0083b47fa9e0776476f1f393ce5aa999af3ec14ca1e29eaebb54ec0505e8b1893d9b38a27afe3ef4788b7865a33b3c6b38f88d8f39d148ff86f790efb0bd            41833 main/binary-arm64/Packages
+ 7a5d672259715bed5d15c3fabffc415eb6ab3ff72c8c5a9aa85f121bb05b4a9479312b7340b5143fd116e3c3ec82388efa328a479570df835ee88969aa7591e3            15461 main/binary-arm64/Packages.gz
  05bafe01c379f2617d479c121b4da1896ed2a007a1d01b8d69022bc2a7759d6db1f5981465f37ab6bfef53c6f4a854de3d21e6c97e5e2a8f54b6840b01009197              163 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEV5m9fzdtEBHFELA2tAyPVRxKuJcFAmsK//oACgkQtAyPVRxK
-uJdDDQv+IgPUFSzFMBERkH8SwnI6YVkw0LtD+RewNsNkHBHbCWeI7i9RAM5OaUDV
-ltEhbmPH1o/QUQ27SzAC8GOMZTwD8X3mBHVqMabZVCCIyky0Zbi1Utgr4NH4mDhF
-90koX34lJr3S8qsX2eADABSV018WkiCoCAKabAk3cbWEWB8nGu93X5R3clCDrU3g
-N+NmGorhLiSVgIy2NLEwyB2D5syVZWkqiubgIaUYGprMaATQkKWPscmMMDBNYhUB
-1d8WLKOXi10o1j2XLHeUOTzr14fTavcQ490Gf2f836lRf2vzKousyOn5s1Iv8dtl
-TXmgF0fxAaeLbEgqW+TDIOnc4fPpk0SxYc1mNx665o2DlOT+njo6LL7R5CCVL1Ek
-oqJQ/WAN5GWu1wDoh910zbn0IGosh5BeMH9yOQivvir89Z0USiXYBUcALeMsyC/3
-KYN0o2rTE8DbtdLALp7ly8Wc3cqJrL3s0WIZZeP+XHMxzgwiLOiNicliqdndmY7C
-FO29QxDx
-=F5j7
+iQGzBAEBCgAdFiEEV5m9fzdtEBHFELA2tAyPVRxKuJcFAmsMZ2YACgkQtAyPVRxK
+uJc99Av7Btf5YnLtjVF7v5Wgwy6PMwzopIuOMmGy62XwXJMMkdMETMpNnUSQfZ6D
+I7kJdEsDfYJcHd4NtU/Sm05vBUlNQ8+S6takSCy3nr9WgpPQRcslwWijkpGZGavJ
+DQi5yK3Zs3PtRmbPllfrz4LBAjRMIiubZZ4rTf15wyl9ENwz8RituCz5rKm9UE3v
+6Ys9Hn+NWlTERRWxE9V5dnid0ZasxfHU2StOWvTQsXm/TXyL4IXLjvgV3UWFZ377
+FcOMIda0We8+OcYGc8AACdtRY6bOa270QAOqe/4JVhCMfvEeOrsZ8XZtQZXaAb2/
+NoJH8ZnWsMq4S+2q0z2f6n12N6cPWNQRF5TYMIUQi3zBzAOE3EXNYtLkhfbjLbEw
+sdfz1Zps851IsXJ3nNiKbdtHH6dlJKuIBLgjvzPbavQyAU+Sh8LM96ueBr9trNkL
+bsEa4lQcfAuV7M+/7kYc3s2HfoUjSsd0p+zx5YB/CCvdAQR3L3HU5WdtxrPdYFtU
+SayPWFWZ
+=e13R
 -----END PGP SIGNATURE-----

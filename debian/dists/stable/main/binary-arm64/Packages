@@ -8,10 +8,10 @@ Replaces: linux-image, linux-image-rpi-v8, linux-image-rpi-2712, raspberrypi-ker
 Priority: 0
 Section: utils
 Filename: pool/main/a/akrex-kernel/akrex-kernel_7.3.1-v8-16k+_arm64.deb
-Size: 103280652
-SHA256: 164e3c70353fa8eb5223ede4d545cd907fd6c29bbddc5213af3b4773170327e0
-SHA1: 86a28f9bbad2b552205d344bbc20e43e48febf5f
-MD5sum: 74a07f9fbcb0c1b3d764cc6ea241aa6b
+Size: 103393172
+SHA256: e6ebb496481dc23ef50e03a0850fe72ef09ce1e90f87fb210b4a81fb25ed228d
+SHA1: 7386af9b342a3db4ec267faa25a8b4464cef012b
+MD5sum: aadcd55bc041a2b187268b882bb84869
 Description:  AK-Rex's kernel for devices with out of tree drivers.
 
 Package: carbon-computers-theme
@@ -29,20 +29,6 @@ MD5sum: f0fddf7f9bb3541ab30bc4e56e488b32
 Description: carbon-computers-theme
  carbon-computers-theme provides wallpapers and boot splash
 
-Package: cardfetch
-Version: 0.1
-Maintainer: cardfetch <rex@linux.com>
-Architecture: arm64
-Provides: cardfetch
-Priority: 0
-Section: utils
-Filename: pool/main/c/cardfetch/cardfetch_0.1_arm64.deb
-Size: 11548
-SHA256: 8955284b7f8cf07b2ae09f00bab7c0dc5b5523aba60fa9a5337be3909781da0d
-SHA1: 820f973f584b5b693d10e8f093d5f303d1f4a2dd
-MD5sum: e13c2b9236fb3c98d72f3e50fdd99fef
-Description: A neofetch type info pane made for 320x170 displays
-
 Package: cardputer-dashboard
 Version: 0.2
 Maintainer: cardputer-dashboard <rex@linux.com>
@@ -51,10 +37,10 @@ Provides: cardputer-dashboard
 Priority: 0
 Section: utils
 Filename: pool/main/c/cardputer-dashboard/cardputer-dashboard_0.2_arm64.deb
-Size: 12184
-SHA256: 3dc7c89bba8ce47f4cb61948b489280152b808a551cdca51ff69cc4eb7d0e896
-SHA1: 90c8ac4b5c7a36a3b31fb2db4cac7c02e83db692
-MD5sum: 927950f1e630086bfa1731db84b0399f
+Size: 11500
+SHA256: eaa54402c04b0debf28dbd4a4e8294602e73c7907c6958b9f954ea8d5647dc3a
+SHA1: 3fc2b359864bcf571b380f13cb9892d9ea40346d
+MD5sum: 9bf47fe8cdef024964c78ab919735a98
 Description: Dashboard for the CradPuter Zero when HDMI is plugged in.
 
 Package: cardputer-launcher-exit
@@ -240,29 +226,20 @@ Description: devterm-tic80-cpi for arm64
  devterm-tic80-cpi for arm64
 
 Package: firstboot-wizard
-Version: 0.1.2
+Version: 0.2
+Maintainer: firstboot-wizard <rex@linux.com>
 Architecture: arm64
-Maintainer: Rex <rex@linux.com>
-Installed-Size: 1856
-Depends: libc6 (>= 2.38), passwd, tzdata
+Depends: libc6, passwd, tzdata
 Recommends: network-manager, kbd
+Provides: firstboot-wizard
 Priority: 0
 Section: utils
-Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.1.2_arm64.deb
-Size: 504536
-SHA256: e88cbfced0e04fcc231e94cd60fab3a60d04539f522d7528b3739e47d8969a45
-SHA1: 1f8103e78a61231628567ffce071dc572220b6fe
-MD5sum: 24cab63c5f204c52dad8e46461cd3790
-Description: graphical first-boot setup wizard for small screens
- Asks for a username, password, country, timezone, Wi-Fi network and login
- mode on the framebuffer before any desktop exists, then creates the user and
- applies the settings. LVGL based; scales from a 320x170 panel (M5Stack
- Cardputer Zero) to 1280x720 (ClockworkPi uConsole), with screen rotation.
- .
- Runs once from firstboot-wizard.service on tty1, before login. System changes
- are made by a shell helper; device-specific steps go in
- /etc/firstboot-wizard.d/ hooks. Uses raspi-config for the Wi-Fi country and
- timezone when it is installed.
+Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.2_arm64.deb
+Size: 536948
+SHA256: 56fec81621898e49d14186e209f08997d8c09ef5ba16c8ca0c8b70ef0344531c
+SHA1: f8d54b4c05d94d997a9faec71bf235894ba921dc
+MD5sum: 80d00fc96e8aef17da4161a3f81d31d2
+Description: Graphical first-boot setup wizard for the Cardputer Zero and uConsole.
 
 Package: fonts-noto-cjk
 Version: 1:20220127+repack1-1

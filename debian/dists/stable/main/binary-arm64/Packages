@@ -8,10 +8,10 @@ Replaces: linux-image, linux-image-rpi-v8, linux-image-rpi-2712, raspberrypi-ker
 Priority: 0
 Section: utils
 Filename: pool/main/a/akrex-kernel/akrex-kernel_7.3.1-v8-16k+_arm64.deb
-Size: 103393172
-SHA256: e6ebb496481dc23ef50e03a0850fe72ef09ce1e90f87fb210b4a81fb25ed228d
-SHA1: 7386af9b342a3db4ec267faa25a8b4464cef012b
-MD5sum: aadcd55bc041a2b187268b882bb84869
+Size: 103388704
+SHA256: 97f4b24997b7326c616572659dbc7c9a3e293eaf58c43e35a9ed4ba0373c705a
+SHA1: c8ccada5d7dbd6bca1c5521caa1f4749e6be00df
+MD5sum: 75982976fbb93d85c46cd0a33399a8fc
 Description:  AK-Rex's kernel for devices with out of tree drivers.
 
 Package: carbon-computers-theme

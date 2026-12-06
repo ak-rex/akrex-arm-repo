@@ -226,7 +226,7 @@ Description: devterm-tic80-cpi for arm64
  devterm-tic80-cpi for arm64
 
 Package: firstboot-wizard
-Version: 0.4
+Version: 0.5
 Maintainer: firstboot-wizard <rex@linux.com>
 Architecture: arm64
 Depends: libc6, passwd, tzdata
@@ -234,11 +234,11 @@ Recommends: network-manager, kbd
 Provides: firstboot-wizard
 Priority: 0
 Section: utils
-Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.4_arm64.deb
-Size: 538280
-SHA256: 0b5bbad81aba72d4990e5eb756bb3a7dec38588c78fae79583681914bfc3c388
-SHA1: 7b050d7b7c0707bd21e8d152e89cf25a78def137
-MD5sum: 3ed7a4acd4d0cee01f9d46d50ad67704
+Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.5_arm64.deb
+Size: 539344
+SHA256: 540e977e42e369987f623387533fcfbb5280b6fbf725b1932b2e9db622042899
+SHA1: f5d4219ee0722ed5b45be04ffabde886308c2dd8
+MD5sum: 013cd1f4d6ee08ed8e52b19b98ddd56e
 Description: Graphical first-boot setup wizard for the Cardputer Zero and uConsole.
 
 Package: fonts-noto-cjk

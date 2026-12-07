@@ -58,17 +58,17 @@ MD5sum: 55e9d3d9f35e60fbc632526ed246c611
 Description: Shortcut to exit M5-launcher to real terminal.
 
 Package: clockworkpi-audio
-Version: 1.2
+Version: 1.3
 Maintainer: clockworkpi-audio <rex@linux.com>
 Architecture: arm64
 Replaces: clockworkpi-audio-shutdown, clockworkpi-audio-patch
 Priority: 0
 Section: utils
-Filename: pool/main/c/clockworkpi-audio/clockworkpi-audio_1.2_arm64.deb
-Size: 244188
-SHA256: 2d44baab786ffdf6e3fe9d3fba046659cec5388d0ab3fdbfdfdbe2c22ff64c7e
-SHA1: 770b523544f58dc36e87c93966b7b5a840a92857
-MD5sum: eddcac2a14125701a3ab513ab6c3d6ba
+Filename: pool/main/c/clockworkpi-audio/clockworkpi-audio_1.3_arm64.deb
+Size: 244332
+SHA256: c257831fca57fc08afa4f726bd908396ed616bd138d8f9f2c3f4bf0e6eb052b7
+SHA1: a42bb902634cc5fedfedcf9fc35afe9dd7dd932b
+MD5sum: 72bd9b93479e65dbe9b5dbe5ae6032b4
 Description: clockworkpi-audio
  clockworkpi-audio provides 3.5mm jack and speaker switching and stopping speaker pop on shutdown.
 
@@ -98,21 +98,6 @@ SHA1: 88f289f13aab03a4197c504799c7230db5cd37e1
 MD5sum: 961c9c985b27363d8641b7e4e251700f
 Description: clockworkpi-backlight
  clockworkpi-backlight turns the panel backlight on if the driver failed to do so.
-
-Package: clockworkpi-kernel
-Version: 6.12.94-v8-16k+
-Architecture: arm64
-Maintainer: clockworkpi-kernel <rex@linux.com>
-Depends: akrex-kernel
-Priority: 0
-Section: utils
-Filename: pool/main/c/clockworkpi-kernel/clockworkpi-kernel_6.12.94-v8-16k+_arm64.deb
-Size: 752
-SHA256: 58a5f0adf32a4e70cac574aa5ea90b478b44383d652eca051cb8156508a93a5b
-SHA1: 214981425b8f2a6f8590a0fb286eaf3b3c090243
-MD5sum: 667c882c741e98e0721a60f33149d677
-Description: transitional dummy package
- This is a transitional dummy package. It can safely be removed.
 
 Package: clockworkpi-theme
 Version: 0.15
@@ -235,10 +220,10 @@ Provides: firstboot-wizard
 Priority: 0
 Section: utils
 Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.6_arm64.deb
-Size: 492352
-SHA256: bbce001fbd60769efbcca0db64b1a2b797ee08ced0a975c2bb4ffd0d6150c145
-SHA1: e4f4a9ae7358981b121994a639b32866138e912f
-MD5sum: 32df09e74d9f4fa1ca3bf6de178b49e5
+Size: 492576
+SHA256: a376aa1686109f01918a41985c2ffa8e8a05e1b78d3f07db5bac99ca30112005
+SHA1: 2345595d7947a7acd005b7d266a58278cf5b633e
+MD5sum: 1fcdd744e08eb379099118fe132b3ee6
 Description: Graphical first-boot setup wizard for the Cardputer Zero and uConsole.
 
 Package: fonts-noto-cjk

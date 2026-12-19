@@ -1,28 +1,28 @@
 Architectures: arm64 all
 Codename: debian
 Components: main
-Date: Sat, 19 Dec 2026 04:01:25 +0000
+Date: Sat, 19 Dec 2026 04:22:27 +0000
 Description: ak-rex's software/kernel repository
 Label: ak-rex Github
 Origin: ak-rex
 Suite: stable
 MD5Sum:
- e730e4f5384314a058cecbdca9567965              196 Release
- a49b05cb63e7d0fb9f6532b269c80176            40904 main/binary-arm64/Packages
- 4272c0f8dcc75afbfe19b31cf5936886            15055 main/binary-arm64/Packages.gz
+ 49ca1d78f28167e7c24be316194afaa5              196 Release
+ b5f14957c3b9ac6229ac04ca82bb6722            40904 main/binary-arm64/Packages
+ bd0044309689ae3fb1298043f1350b89            15055 main/binary-arm64/Packages.gz
  d9ab9793dc7c53a890c6eea312745acf              163 main/binary-arm64/Release
 SHA1:
- 392ef6e9c463ae26a28eccbb6f3cab31108d07c9              196 Release
- 8652c6d0792f461d029b2b50b1b00726cce08a29            40904 main/binary-arm64/Packages
- 8ca881dcd14d503c520f5e67e013162d9abb0d89            15055 main/binary-arm64/Packages.gz
+ 282db195c2aecfcc62ea119ec95638c71ab56784              196 Release
+ 11ee859599c332be6df5d035ff8f8ed56201dfc3            40904 main/binary-arm64/Packages
+ c5ac40f92d9286c56c9b80bf46e4a570f3afa605            15055 main/binary-arm64/Packages.gz
  82b72e6b91366f4bc3839daea7616a63d75249fb              163 main/binary-arm64/Release
 SHA256:
- c8bdae1a88f0e53e29889a07252b2a0e900f9703ec6b277eb16b5ea121cb9db2              196 Release
- 10fb0a32f32c17d7fb917ca6cc768501ebc466c81985562d9a0f8c915be95caf            40904 main/binary-arm64/Packages
- 8c4c4416e104e303416d214a3f4966fc93bc227ee498264485cf6fcdbd627778            15055 main/binary-arm64/Packages.gz
+ 13450f44d6482f3a1109348b4479149c4754abb8a7ff6e544d72ee5aaaaf8d65              196 Release
+ eda5b33e8a022177b0d05b3798d17d6ae57f499def4146250ca35b2e6d1c8be3            40904 main/binary-arm64/Packages
+ b5c35917291ee1e2c5767888d22445b95f256e5d3f9f858ffc8f38f2a242e137            15055 main/binary-arm64/Packages.gz
  b2faf27614db74b7be9d633506d5c5b080d324d727df47493766e27af6d32042              163 main/binary-arm64/Release
 SHA512:
- 921878a93ea0b357a4e55e1f2d76ba192585dd16148bf4a61663d5153c83d82e512de9e650641f38ef44b1c0183d4f89e45385fdc2c60573b6315e06352bc9fe              196 Release
- feae74061c772b331217a464619b61d56188632829af371cc8b37282ffa54da60605a13644990c28b8a3cfc22dc59016a49a902e66b491455aba5afc04eaabb5            40904 main/binary-arm64/Packages
- 7e2174da15c050a22591526bdd918011f1fbeb48859584ee7cab06312c4ec792ff1c574ad78e9e30b8dded51d86ee5018d2d39807b75add7098861fd3f5fae6c            15055 main/binary-arm64/Packages.gz
+ ac028e0f774dd1450ae55aedb29350e4f8f6813adfdfcf1cafe5010941c81a627eb329be03d949567a123df256354f9471bc5d70e911eb287ba3de5d160690b7              196 Release
+ 538bc8ee23822d535500d1f6e4ecea68ee5c50fb5ca3721384d5c0d0a1602810cd11373413d3a49fd56795a9ecfbb01e4e41f5275a934b15c415e7279e830938            40904 main/binary-arm64/Packages
+ 788a43353890973570c35e027b5257cd1eb9b2e2dc6194a76e32da0564b26d59452fe4e05b20dffe4cbb756a27360e25b7de6d17fbcb255260504d055396fb9e            15055 main/binary-arm64/Packages.gz
  05bafe01c379f2617d479c121b4da1896ed2a007a1d01b8d69022bc2a7759d6db1f5981465f37ab6bfef53c6f4a854de3d21e6c97e5e2a8f54b6840b01009197              163 main/binary-arm64/Release

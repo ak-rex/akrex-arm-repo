@@ -7,10 +7,10 @@ Provides: adsb-radar
 Priority: 0
 Section: utils
 Filename: pool/main/a/adsb-radar/adsb-radar_0.6_arm64.deb
-Size: 773860
-SHA256: 0605a1e8a3ad4605085399f077a660b80a6eba15668edaef2a41e57a33a56503
-SHA1: d9a365958118943ea09766cca8dc0769625c1351
-MD5sum: c8dca0c4848905314f1e6ae8d08c3a50
+Size: 774172
+SHA256: 39470540ffe9c063f74aaaf22ca522581010f58a151e1288c8c61aaa89231753
+SHA1: 54a1fa8dbbd72e76268f163a324b344d9f309f20
+MD5sum: 7b15a00496eab5abafc23502426ef6e7
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: akrex-kernel

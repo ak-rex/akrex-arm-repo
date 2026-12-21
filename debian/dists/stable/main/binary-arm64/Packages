@@ -334,18 +334,18 @@ Description:
   A private YouTube client
 
 Package: gps-client
-Version: 0.2
+Version: 0.3
 Maintainer: gps-client <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
 Provides: gps-client
 Priority: 0
 Section: utils
-Filename: pool/main/g/gps-client/gps-client_0.2_arm64.deb
-Size: 766856
-SHA256: add981148679e350df0f8ec80e4d6d231df164d30ba69e48a33623d809855b0f
-SHA1: 1b350138199e77b85bf29b596fbe66403d6f6986
-MD5sum: d886efa727bfd2d414dd42292469d2f1
+Filename: pool/main/g/gps-client/gps-client_0.3_arm64.deb
+Size: 786836
+SHA256: 883716874345173e1ad190db5778f7e29729fa66b2a5f55e81d55b11b4f2eff7
+SHA1: 7034a1aa8806e291edf7e55b0099d50d60460fbd
+MD5sum: dac676921e9c1d557c337b1e87924d55
 Description: GPS and GNSS receiver monitor: fix, sky view, signal levels, map and raw NMEA, in a window or fullscreen on the framebuffer.
 
 Package: hackergadgets-uconsole-aio-board

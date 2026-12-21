@@ -1,16 +1,16 @@
 Package: adsb-radar
-Version: 0.7
+Version: 0.8
 Maintainer: adsb-radar <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), librtlsdr0, libsdl2-2.0-0, libcurl4t64, libjpeg62-turbo, zlib1g
 Provides: adsb-radar
 Priority: 0
 Section: utils
-Filename: pool/main/a/adsb-radar/adsb-radar_0.7_arm64.deb
+Filename: pool/main/a/adsb-radar/adsb-radar_0.8_arm64.deb
 Size: 774792
-SHA256: ce8257be6ce0f66e7db384d31ee36f99c84a66117cf839b67e48829a8effdab3
-SHA1: 979db5076fde81bee60b2babe91885d86077abc7
-MD5sum: 449181e7ef8c17e21cc2f170010ca36c
+SHA256: 0daee48f0024da5a5ea3680d148e462238b96fb305f0aa17b5e96985a02a1050
+SHA1: ffa68ed90ca9535898481f7976a29a2c731dd16e
+MD5sum: 90bf772ed88e7ba83f3f741806a6e793
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: akrex-kernel
@@ -332,6 +332,21 @@ SHA1: 5879f6c0bf9b35580beb65ce05e7351b254eb43b
 MD5sum: e5cf3c5ce3bdbfc52db08fc073accb98
 Description: 
   A private YouTube client
+
+Package: gps-client
+Version: 0.2
+Maintainer: gps-client <rex@linux.com>
+Architecture: arm64
+Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
+Provides: gps-client
+Priority: 0
+Section: utils
+Filename: pool/main/g/gps-client/gps-client_0.2_arm64.deb
+Size: 766856
+SHA256: add981148679e350df0f8ec80e4d6d231df164d30ba69e48a33623d809855b0f
+SHA1: 1b350138199e77b85bf29b596fbe66403d6f6986
+MD5sum: d886efa727bfd2d414dd42292469d2f1
+Description: GPS and GNSS receiver monitor: fix, sky view, signal levels, map and raw NMEA, in a window or fullscreen on the framebuffer.
 
 Package: hackergadgets-uconsole-aio-board
 Version: 1.41

@@ -1,16 +1,16 @@
 Package: adsb-radar
-Version: 0.8
+Version: 0.9
 Maintainer: adsb-radar <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), librtlsdr0, libsdl2-2.0-0, libcurl4t64, libjpeg62-turbo, zlib1g
 Provides: adsb-radar
 Priority: 0
 Section: utils
-Filename: pool/main/a/adsb-radar/adsb-radar_0.8_arm64.deb
-Size: 774792
-SHA256: 0daee48f0024da5a5ea3680d148e462238b96fb305f0aa17b5e96985a02a1050
-SHA1: ffa68ed90ca9535898481f7976a29a2c731dd16e
-MD5sum: 90bf772ed88e7ba83f3f741806a6e793
+Filename: pool/main/a/adsb-radar/adsb-radar_0.9_arm64.deb
+Size: 792044
+SHA256: ffb1146496f0c985bccf54d9c580e5b3f7d65fc450c68fb466d86ec828910179
+SHA1: daf7c8779c927bc1413d7dac4b82c9cb2069a7ca
+MD5sum: c210a8481f36ab19f141bbe83754f396
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: akrex-kernel

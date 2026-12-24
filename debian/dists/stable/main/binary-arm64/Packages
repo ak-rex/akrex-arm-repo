@@ -633,6 +633,38 @@ MD5sum: 2cd2696521a525fa237c170d0eecd6bc
 Description: pygpsclient
  This package installs and configures PYGPSClient for the uConsole with HackerGadgets RTL-SDR/LoRa/GPS/RTC/USBHUB All-In-One Extension Board.
 
+Package: rf-deck
+Version: 0.5
+Maintainer: rf-deck <rex@linux.com>
+Architecture: arm64
+Depends: libc6 (>= 2.38), libsdl2-2.0-0
+Recommends: librtlsdr0 | librtlsdr2, libhackrf0
+Suggests: rf-deck-hd
+Provides: rf-deck
+Priority: 0
+Section: utils
+Filename: pool/main/r/rf-deck/rf-deck_0.5_arm64.deb
+Size: 847880
+SHA256: 09763cb23bec5e499c217bbdc4236bd91f32d196f3d58842c00f41c7d1484ea8
+SHA1: d31f8ac01ea82e9cf12b1815094b4c2754a00c05
+MD5sum: 772ffd2d49dc3d38239422b360dd5129
+Description: Receive-only SDR deck for RTL-SDR and HackRF, with scanner, decoders and recorder
+
+Package: rf-deck-hd
+Version: 0.5
+Maintainer: rf-deck <rex@linux.com>
+Architecture: arm64
+Depends: libc6 (>= 2.34), libfftw3-single3, librtlsdr0
+Provides: rf-deck-hd
+Priority: 0
+Section: utils
+Filename: pool/main/r/rf-deck-hd/rf-deck-hd_0.5_arm64.deb
+Size: 183232
+SHA256: 4def683fb696be4d33895ff102361fc0cfad4c125ac350a5161f898b8fd434da
+SHA1: eb540e90c3a47e8796b4456a0a1e68cec156ebba
+MD5sum: 59a84a0e2169245c2adbf111280cb8a1
+Description: HD Radio (NRSC-5) for rf-deck: the nrsc5 library with FAAD2 built in
+
 Package: rpi-firmware
 Version: 0.2
 Maintainer: rpi-firmware <rex@linux.com>

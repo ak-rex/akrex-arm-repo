@@ -551,6 +551,21 @@ Description: LightDM KDE6 Greeter
  .
  (Converted from a rpm package by alien version 8.95.6.)
 
+Package: mesh-deck
+Version: 0.2
+Maintainer: mesh-deck <rex@linux.com>
+Architecture: arm64
+Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
+Provides: mesh-deck
+Priority: 0
+Section: utils
+Filename: pool/main/m/mesh-deck/mesh-deck_0.2_arm64.deb
+Size: 885324
+SHA256: f056363bd885692dd64e5e6fc5577725c1fc8c09b2b12e9ae636b4a397d56839
+SHA1: 672d9631e3cc218e6967e8acea57eb7254b41dd5
+MD5sum: 953d597dabe1751ebd27f24137bde613
+Description: Meshtastic and MeshCore client that runs the LoRa radio itself, in a window or fullscreen on the framebuffer.
+
 Package: meshtastic-mui
 Version: 1.16
 Maintainer: ak-rex <rex@linux.com>

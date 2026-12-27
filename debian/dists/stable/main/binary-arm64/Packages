@@ -13,6 +13,22 @@ SHA1: daf7c8779c927bc1413d7dac4b82c9cb2069a7ca
 MD5sum: c210a8481f36ab19f141bbe83754f396
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
+Package: aio-desktop
+Version: 0.1
+Maintainer: aio-desktop <rex@linux.com>
+Architecture: arm64
+Depends: libc6 (>= 2.38), libsdl2-2.0-0
+Recommends: adsb-radar, gps-client, mesh-deck, rf-deck
+Provides: aio-desktop
+Priority: 0
+Section: utils
+Filename: pool/main/a/aio-desktop/aio-desktop_0.1_arm64.deb
+Size: 752228
+SHA256: 5971a4b2d7181ecdd2f1f61455324706c3721b2f2f65abc809c3ec8d60a10a16
+SHA1: bac1c3502054ac165e1e025b11059d1a7d64c7b8
+MD5sum: 4762de216e9e453ca00ace0309688355
+Description: Desktop for the uConsole with a HackerGadgets AIO board: the apps that use its radios and a switch for each module.
+
 Package: akrex-kernel
 Version: 7.3.1-v8-16k+
 Architecture: arm64
@@ -226,7 +242,7 @@ Description: devterm-tic80-cpi for arm64
  devterm-tic80-cpi for arm64
 
 Package: firstboot-wizard
-Version: 0.6
+Version: 0.7
 Maintainer: firstboot-wizard <rex@linux.com>
 Architecture: arm64
 Depends: libc6, passwd, tzdata
@@ -234,11 +250,11 @@ Recommends: network-manager, kbd
 Provides: firstboot-wizard
 Priority: 0
 Section: utils
-Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.6_arm64.deb
-Size: 492576
-SHA256: a376aa1686109f01918a41985c2ffa8e8a05e1b78d3f07db5bac99ca30112005
-SHA1: 2345595d7947a7acd005b7d266a58278cf5b633e
-MD5sum: 1fcdd744e08eb379099118fe132b3ee6
+Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.7_arm64.deb
+Size: 494372
+SHA256: 6c983e752aa204ed593d429382890dac4a3a71027730d2be1e0209cb99cc445c
+SHA1: d4af69f1c7704076bc8937ab1c02650b2b9dd06c
+MD5sum: 63512f56332775046c1bd5f3bfb68af1
 Description: Graphical first-boot setup wizard for the Cardputer Zero and uConsole.
 
 Package: fonts-noto-cjk

@@ -365,20 +365,20 @@ MD5sum: dac676921e9c1d557c337b1e87924d55
 Description: GPS and GNSS receiver monitor: fix, sky view, signal levels, map and raw NMEA, in a window or fullscreen on the framebuffer.
 
 Package: hackergadgets-uconsole-aio-board
-Version: 1.41
+Version: 1.42
 Maintainer: ak-rex <rex@linux.com>
 Architecture: all
 Depends: rtl-sdr
-Recommends: tar1090, sdrpp-brown, pygpsclient
+Recommends: adsb-radar, rf-deck, rf-deck-hd, gps-client, mesh-deck
 Priority: 0
 Section: utils
-Filename: pool/main/h/hackergadgets-uconsole-aio-board/hackergadgets-uconsole-aio-board_1.41_all.deb
-Size: 1512
-SHA256: 000a8bcc71833f946c74c12967d4788ea906868ef7cb6ab02ce6ba8117b831db
-SHA1: a4256652d06c4f83864ed34ffc7478e1526c1a29
-MD5sum: e0abcd2ecfa333c7ca4ef236e1038c08
+Filename: pool/main/h/hackergadgets-uconsole-aio-board/hackergadgets-uconsole-aio-board_1.42_all.deb
+Size: 1468
+SHA256: d9f3215ec98ab0ae3106eefad4cd53828588748f82de6d60574dbc10cc2ce632
+SHA1: 1075dfffb910625e8abd23f6abc905df7c0a8d3f
+MD5sum: fd9e147bbf03d8ab5d346c5d152ed286
 Description: hackergadgets-uconsole-aio-board
- This package helps install and configures SDR++ Brown, PYGPSClient and tar1090 for the uConsole with HackerGadgets RTL-SDR/LoRa/GPS/RTC/USBHUB All-In-One Extension Board.
+ This package helps install and configures RF Deck, GPS Client, ADS-B Radar and Mesh Deck for the uConsole with HackerGadgets RTL-SDR/LoRa/GPS/RTC/USBHUB All-In-One Extension Board.
 
 Package: librtlsdr-dev
 Source: rtl-sdr
@@ -583,17 +583,17 @@ MD5sum: 953d597dabe1751ebd27f24137bde613
 Description: Meshtastic and MeshCore client that runs the LoRa radio itself, in a window or fullscreen on the framebuffer.
 
 Package: meshtastic-mui
-Version: 1.16
+Version: 1.17
 Maintainer: ak-rex <rex@linux.com>
 Architecture: all
 Depends: libgpiod-dev, libyaml-cpp-dev, libbluetooth-dev, libusb-1.0-0-dev, libi2c-dev, openssl, libssl-dev, libulfius-dev, liborcania-dev, clockworkpi-backlight, jq, libasan8, libusb-1.0-0-dev, ncurses-bin, zlib1g-dev, zlib1g, pkg-config, libc6-dev, libncurses-dev, libncurses5-dev, libncursesw5-dev, dos2unix, libjpeg-dev, zlib1g-dev, tk-dev, meshtasticd
 Priority: 0
 Section: utils
-Filename: pool/main/m/meshtastic-mui/meshtastic-mui_1.16_all.deb
-Size: 31841720
-SHA256: 812db46191dfcb9f9b03cd067532f0dd1a24260508a863b87c82295da5597e61
-SHA1: cde6e54ce98d94eb05b2bfdc793bcb3d31bd3775
-MD5sum: d6a4ac6122cefda082c0ed756b29a239
+Filename: pool/main/m/meshtastic-mui/meshtastic-mui_1.17_all.deb
+Size: 31839708
+SHA256: 581a2673b51ef293471cfd435c2a18a4ec0a28c304a6922c37931eb398d85ace
+SHA1: 58a19ff881ea3a9fa11b8c173dcb797be004234e
+MD5sum: fbc39ebe24505ff3c055ae17bbcbc6fd
 Description: meshtastic-mui
  This package installs and configures meshtasticd and meshtastic-mui for the uConsole with HackerGadgets RTL-SDR/LoRa/GPS/RTC/USBHUB All-In-One Extension Board.
 

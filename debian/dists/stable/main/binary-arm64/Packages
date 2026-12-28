@@ -14,7 +14,7 @@ MD5sum: c210a8481f36ab19f141bbe83754f396
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: aio-desktop
-Version: 0.1
+Version: 0.2
 Maintainer: aio-desktop <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0
@@ -22,11 +22,11 @@ Recommends: adsb-radar, gps-client, mesh-deck, rf-deck
 Provides: aio-desktop
 Priority: 0
 Section: utils
-Filename: pool/main/a/aio-desktop/aio-desktop_0.1_arm64.deb
-Size: 752228
-SHA256: 5971a4b2d7181ecdd2f1f61455324706c3721b2f2f65abc809c3ec8d60a10a16
-SHA1: bac1c3502054ac165e1e025b11059d1a7d64c7b8
-MD5sum: 4762de216e9e453ca00ace0309688355
+Filename: pool/main/a/aio-desktop/aio-desktop_0.2_arm64.deb
+Size: 754068
+SHA256: bd8f1d78f862e20cee4c336f30e957ffa43388558544f69d4614fa0a51c14aa8
+SHA1: 20389af8ec499b86d9068df701d544deb4529460
+MD5sum: b4f43124fed5a9481f018215f3e8452a
 Description: Desktop for the uConsole with a HackerGadgets AIO board: the apps that use its radios and a switch for each module.
 
 Package: akrex-kernel
@@ -548,18 +548,18 @@ Description: LightDM KDE6 Greeter
  (Converted from a rpm package by alien version 8.95.6.)
 
 Package: mesh-deck
-Version: 0.2
+Version: 0.3
 Maintainer: mesh-deck <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
 Provides: mesh-deck
 Priority: 0
 Section: utils
-Filename: pool/main/m/mesh-deck/mesh-deck_0.2_arm64.deb
-Size: 885324
-SHA256: f056363bd885692dd64e5e6fc5577725c1fc8c09b2b12e9ae636b4a397d56839
-SHA1: 672d9631e3cc218e6967e8acea57eb7254b41dd5
-MD5sum: 953d597dabe1751ebd27f24137bde613
+Filename: pool/main/m/mesh-deck/mesh-deck_0.3_arm64.deb
+Size: 887220
+SHA256: a50d503476e5e8fa7b94878273c6c9295b080da1116b3b2f3cf1cce96015aa38
+SHA1: 0921fa1c1f18da2ac7b2b468fbe25365428577ae
+MD5sum: e2f93bcc20f4300a7a0429f1c1893039
 Description: Meshtastic and MeshCore client that runs the LoRa radio itself, in a window or fullscreen on the framebuffer.
 
 Package: openterfaceqt

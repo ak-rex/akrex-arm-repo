@@ -14,7 +14,7 @@ MD5sum: a0e7bfa4a1854f72303e998cabbfd40c
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: aio-desktop
-Version: 0.2
+Version: 0.3
 Maintainer: aio-desktop <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0
@@ -22,11 +22,11 @@ Recommends: adsb-radar, gps-client, mesh-deck, rf-deck
 Provides: aio-desktop
 Priority: 0
 Section: utils
-Filename: pool/main/a/aio-desktop/aio-desktop_0.2_arm64.deb
-Size: 754068
-SHA256: bd8f1d78f862e20cee4c336f30e957ffa43388558544f69d4614fa0a51c14aa8
-SHA1: 20389af8ec499b86d9068df701d544deb4529460
-MD5sum: b4f43124fed5a9481f018215f3e8452a
+Filename: pool/main/a/aio-desktop/aio-desktop_0.3_arm64.deb
+Size: 753628
+SHA256: cad642f74941cef8b208842dc363363590497c2e6ce9579401c7c2f34ebc9873
+SHA1: bab2deb1c05602347e51ee9a0a4eaf1ff66575f9
+MD5sum: cad1e0e6b0ce717262be1bb5b6fb9728
 Description: Desktop for the uConsole with a HackerGadgets AIO board: the apps that use its radios and a switch for each module.
 
 Package: akrex-kernel

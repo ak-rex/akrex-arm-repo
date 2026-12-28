@@ -1,16 +1,16 @@
 Package: adsb-radar
-Version: 0.9
+Version: 1.0
 Maintainer: adsb-radar <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), librtlsdr0, libsdl2-2.0-0, libcurl4t64, libjpeg62-turbo, zlib1g
 Provides: adsb-radar
 Priority: 0
 Section: utils
-Filename: pool/main/a/adsb-radar/adsb-radar_0.9_arm64.deb
-Size: 792044
-SHA256: ffb1146496f0c985bccf54d9c580e5b3f7d65fc450c68fb466d86ec828910179
-SHA1: daf7c8779c927bc1413d7dac4b82c9cb2069a7ca
-MD5sum: c210a8481f36ab19f141bbe83754f396
+Filename: pool/main/a/adsb-radar/adsb-radar_1.0_arm64.deb
+Size: 793932
+SHA256: 919d0f30489c522c4d7bb8e61db294f13d62eff8f1d28dbb1bd99ae657a6dd97
+SHA1: c21b1dea1f956af1cd952b9f0778502060ef61bb
+MD5sum: a0e7bfa4a1854f72303e998cabbfd40c
 Description: ADS-B aircraft radar for an RTL-SDR, in a window or fullscreen on the framebuffer.
 
 Package: aio-desktop
@@ -242,7 +242,7 @@ Description: devterm-tic80-cpi for arm64
  devterm-tic80-cpi for arm64
 
 Package: firstboot-wizard
-Version: 0.7
+Version: 0.8
 Maintainer: firstboot-wizard <rex@linux.com>
 Architecture: arm64
 Depends: libc6, passwd, tzdata
@@ -250,11 +250,11 @@ Recommends: network-manager, kbd
 Provides: firstboot-wizard
 Priority: 0
 Section: utils
-Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.7_arm64.deb
-Size: 494372
-SHA256: 6c983e752aa204ed593d429382890dac4a3a71027730d2be1e0209cb99cc445c
-SHA1: d4af69f1c7704076bc8937ab1c02650b2b9dd06c
-MD5sum: 63512f56332775046c1bd5f3bfb68af1
+Filename: pool/main/f/firstboot-wizard/firstboot-wizard_0.8_arm64.deb
+Size: 495764
+SHA256: 31498b23bb1c0c25d70f57084467cafb808a1e3194188149770aed3c94d9dcd7
+SHA1: a52a75ff78c19671af3defebeca1b7713ad9c8e7
+MD5sum: 2b247e72a267515b2d841d8634deb715
 Description: Graphical first-boot setup wizard for the Cardputer Zero and uConsole.
 
 Package: fonts-noto-cjk
@@ -330,33 +330,33 @@ Description: OpenGL Utility Toolkit
  toolkits like GTK+ or Motif.
 
 Package: gps-client
-Version: 0.3
+Version: 0.4
 Maintainer: gps-client <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
 Provides: gps-client
 Priority: 0
 Section: utils
-Filename: pool/main/g/gps-client/gps-client_0.3_arm64.deb
-Size: 786836
-SHA256: 883716874345173e1ad190db5778f7e29729fa66b2a5f55e81d55b11b4f2eff7
-SHA1: 7034a1aa8806e291edf7e55b0099d50d60460fbd
-MD5sum: dac676921e9c1d557c337b1e87924d55
+Filename: pool/main/g/gps-client/gps-client_0.4_arm64.deb
+Size: 789672
+SHA256: 8ea4d84ca1b549829cd58f012c03a4242cd441d62b5fb1754cc1078459456244
+SHA1: 4107bf73afe91e882dd1d960cdccf84cf25b4897
+MD5sum: af4fda73a3f21a4407d15842e2537f52
 Description: GPS and GNSS receiver monitor: fix, sky view, signal levels, map and raw NMEA, in a window or fullscreen on the framebuffer.
 
 Package: hackergadgets-uconsole-aio-board
-Version: 1.42
+Version: 1.43
 Maintainer: ak-rex <rex@linux.com>
 Architecture: all
 Depends: rtl-sdr
 Recommends: adsb-radar, rf-deck, rf-deck-hd, gps-client, mesh-deck
 Priority: 0
 Section: utils
-Filename: pool/main/h/hackergadgets-uconsole-aio-board/hackergadgets-uconsole-aio-board_1.42_all.deb
-Size: 1468
-SHA256: d9f3215ec98ab0ae3106eefad4cd53828588748f82de6d60574dbc10cc2ce632
-SHA1: 1075dfffb910625e8abd23f6abc905df7c0a8d3f
-MD5sum: fd9e147bbf03d8ab5d346c5d152ed286
+Filename: pool/main/h/hackergadgets-uconsole-aio-board/hackergadgets-uconsole-aio-board_1.43_all.deb
+Size: 1708
+SHA256: d694757647d60368bc0dcc9c57f74500fe04f4cd9533d210a6a6fec456791596
+SHA1: d532463701c77e064624f7b6be6afc21db2da9d1
+MD5sum: 632eca8f862a0a1f04834164d756339b
 Description: hackergadgets-uconsole-aio-board
  This package helps install and configures RF Deck, GPS Client, ADS-B Radar and Mesh Deck for the uConsole with HackerGadgets RTL-SDR/LoRa/GPS/RTC/USBHUB All-In-One Extension Board.
 
@@ -548,18 +548,18 @@ Description: LightDM KDE6 Greeter
  (Converted from a rpm package by alien version 8.95.6.)
 
 Package: mesh-deck
-Version: 0.3
+Version: 0.4
 Maintainer: mesh-deck <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64
 Provides: mesh-deck
 Priority: 0
 Section: utils
-Filename: pool/main/m/mesh-deck/mesh-deck_0.3_arm64.deb
-Size: 887220
-SHA256: a50d503476e5e8fa7b94878273c6c9295b080da1116b3b2f3cf1cce96015aa38
-SHA1: 0921fa1c1f18da2ac7b2b468fbe25365428577ae
-MD5sum: e2f93bcc20f4300a7a0429f1c1893039
+Filename: pool/main/m/mesh-deck/mesh-deck_0.4_arm64.deb
+Size: 886916
+SHA256: fb06e1057a0e23540c572bf3f6201b368420301328ee2a5cfa3bf610e81de689
+SHA1: dafc7e458e66561fa9d0e72669616f83eb619602
+MD5sum: 21dee9503afa135d23c8f918b6f1e596
 Description: Meshtastic and MeshCore client that runs the LoRa radio itself, in a window or fullscreen on the framebuffer.
 
 Package: openterfaceqt
@@ -615,7 +615,7 @@ Description: FreqOS first-run wizard
  Wizard which performs initial configuration of FreqOS system settings
 
 Package: rf-deck
-Version: 0.5
+Version: 0.6
 Maintainer: rf-deck <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.38), libsdl2-2.0-0
@@ -624,26 +624,26 @@ Suggests: rf-deck-hd
 Provides: rf-deck
 Priority: 0
 Section: utils
-Filename: pool/main/r/rf-deck/rf-deck_0.5_arm64.deb
-Size: 847880
-SHA256: 09763cb23bec5e499c217bbdc4236bd91f32d196f3d58842c00f41c7d1484ea8
-SHA1: d31f8ac01ea82e9cf12b1815094b4c2754a00c05
-MD5sum: 772ffd2d49dc3d38239422b360dd5129
+Filename: pool/main/r/rf-deck/rf-deck_0.6_arm64.deb
+Size: 848964
+SHA256: d612d65600d6ea79708bb8bd9918224f82e991b8fef3448f40efd4bf27ad3f34
+SHA1: 66c16326527a39cccb04319fa1e63b43b284f7f4
+MD5sum: 04b5e9b0e55ef1d8c1161b278346e62f
 Description: Receive-only SDR deck for RTL-SDR and HackRF, with scanner, decoders and recorder
 
 Package: rf-deck-hd
-Version: 0.5
+Version: 0.6
 Maintainer: rf-deck <rex@linux.com>
 Architecture: arm64
 Depends: libc6 (>= 2.34), libfftw3-single3, librtlsdr0
 Provides: rf-deck-hd
 Priority: 0
 Section: utils
-Filename: pool/main/r/rf-deck-hd/rf-deck-hd_0.5_arm64.deb
-Size: 183232
-SHA256: 4def683fb696be4d33895ff102361fc0cfad4c125ac350a5161f898b8fd434da
-SHA1: eb540e90c3a47e8796b4456a0a1e68cec156ebba
-MD5sum: 59a84a0e2169245c2adbf111280cb8a1
+Filename: pool/main/r/rf-deck-hd/rf-deck-hd_0.6_arm64.deb
+Size: 183356
+SHA256: 69069efb3742f8b160e3f3815f975542d25b110dcced61802b9e4064785537f7
+SHA1: 1975c3536df3f8ec84241e2c7b10e6c0e509df57
+MD5sum: 580ac0562e431fb61a42e190e0809025
 Description: HD Radio (NRSC-5) for rf-deck: the nrsc5 library with FAAD2 built in
 
 Package: rpi-firmware
